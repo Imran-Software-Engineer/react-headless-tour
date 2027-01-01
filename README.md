@@ -5,9 +5,11 @@
 [![bundle size](https://img.shields.io/bundlephobia/minzip/react-headless-tour)](https://bundlephobia.com/package/react-headless-tour)
 [![license](https://img.shields.io/npm/l/react-headless-tour.svg)](./LICENSE)
 
-Fully customizable, **headless** product tour / onboarding library for React & Next.js.
+A headless **React product tour** library for guided onboarding in React and Next.js apps. Customize each step with CSS or bring your own components.
 
-All the logic, none of the opinions. The library owns targeting, positioning, the animated spotlight, keyboard navigation and state — you own every pixel. Restyle it with CSS variables, class names, or replace whole components with your own.
+**[Try the live demo](https://react-headless-tour-mu.vercel.app/)** · `npm install react-headless-tour` · [Quick start](#quick-start)
+
+[![React product tour spotlight moving from the install command to the live playground and theme picker](https://raw.githubusercontent.com/Imran-Software-Engineer/react-headless-tour/main/docs/tour.gif)](https://react-headless-tour-mu.vercel.app/)
 
 - 🪶 **Tiny** — ~4.5 kB min+gzip of library code (~12 kB total with its single dependency, Floating UI). No animation library.
 - 🎨 **Three levels of theming** — CSS variables → per-part `classNames` → full component replacement
